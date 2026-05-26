@@ -1,0 +1,12 @@
+{
+  "provider": "OpenAI-compatible",
+  "test_mode": false,
+  "api_key": null,
+  "base_url": "",
+  "text_model": "",
+  "image_model": "",
+  "temperature": 0.7,
+  "max_tokens": 1200,
+  "image_size": "1024x1024",
+  "image_count": 1
+}
